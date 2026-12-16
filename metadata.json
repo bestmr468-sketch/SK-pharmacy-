@@ -1,0 +1,6 @@
+{
+  "name": "SK Pharmacy",
+  "description": "Offline-first pharmacy inventory, FEFO batch expiry tracking, shelf organization, and counter billing app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
